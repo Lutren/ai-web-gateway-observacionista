@@ -2,8 +2,8 @@
 
 Evidence-envelope gateway for API, reader and browser observations with routing, retries, caching and MCP-facing interfaces.
 
-Status: `STAGED_LOCAL_ONLY_LICENSE_BLOCK`. This staging repo is local-only until secret
-scan, path scrub, claims scan, license review and ActionGate approval pass.
+Status: `STAGED_LOCAL_ONLY`. This staging repo is local-only until current
+secret scan, path scrub, claims scan and ActionGate approval pass.
 
 ## What This Includes
 
@@ -17,7 +17,7 @@ See `PRIVATE_EXCLUSIONS.md`.
 
 ## License
 
-License review required; AGPL-3.0 or Apache-2.0 plus commercial option are candidates.
+MIT License for this sanitized public skeleton.
 
 ## Next Steps
 

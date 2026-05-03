@@ -9,8 +9,8 @@ Evidence-envelope gateway for API, reader and browser observations with routing,
 | field | value |
 |---|---|
 | repo | `ai-web-gateway-observacionista` |
-| status | `STAGED_LOCAL_ONLY_LICENSE_BLOCK` |
-| license | License review required; AGPL-3.0 or Apache-2.0 plus commercial option are candidates. |
+| status | `STAGED_LOCAL_ONLY` |
+| license | MIT License for this sanitized public skeleton. |
 | fixtures | synthetic only |
 | private boundary | see `PRIVATE_EXCLUSIONS.md` |
 
